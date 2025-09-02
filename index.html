@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kuru — Frontend Developer Junior</title>
+  <meta name="description" content="Frontend Developer Junior en Buenos Aires. Desarrollo sitios web modernos, rápidos y accesibles. Portafolio con proyectos reales, freelance y personales. Contacto directo por email o WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css" />
+  <script defer data-domain="TU-DOMINIO-AQUI" src="https://plausible.io/js/script.js"></script>
+</head>
+<body class="theme-light">
+  <a class="skiplink" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Principal">
+      <a class="nav__brand" href="#hero" aria-label="Inicio">
+        <span class="logo-type">KURU<span class="dot">.</span></span>
+      </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span aria-hidden="true">☰</span>
+      </button>
+      <ul id="menu" class="nav__menu">
+        <li><a href="#about" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="#contact" class="btn btn--primary" data-i18n="nav.contact">Contacto</a></li>
+        <li>
+          <button class="btn btn--ghost" id="lang-switch" aria-label="Cambiar idioma">
+            <span id="lang-label">ES</span> / EN
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div>
+          <h1 id="hero-title" data-i18n="hero.title">Frontend Developer Junior</h1>
+          <p class="hero__lead" data-i18n="hero.lead">
+            Desarrollo sitios web modernos, rápidos y accesibles con HTML, CSS y JavaScript.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects" data-i18n="hero.ctaProjects">Ver proyectos</a>
+            <a class="btn" href="#contact" data-i18n="hero.ctaContact">Hablemos</a>
+          </div>
+        </div>
+        <figure class="hero__figure" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="280" height="220" viewBox="0 0 560 440">
+            <defs>
+              <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="100%" stop-color="#f4f3ff"/>
+              </linearGradient>
+            </defs>
+            <rect width="560" height="440" rx="24" fill="url(#g)"/>
+            <circle cx="140" cy="160" r="60" fill="#7c3aed" opacity="0.9"/>
+            <rect x="240" y="100" width="260" height="60" rx="12" fill="#ededff"/>
+            <rect x="240" y="180" width="180" height="60" rx="12" fill="#e7e2ff"/>
+            <rect x="240" y="260" width="220" height="60" rx="12" fill="#f1ecff"/>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2 data-i18n="about.title">Sobre mí</h2>
+          <p data-i18n="about.text">
+            Soy un desarrollador web junior orientado a maquetación semántica, CSS moderno (Flex/Grid) y JS para interacción. Enfoco mi trabajo en performance, accesibilidad y claridad visual.
+          </p>
+          <ul class="tags" aria-label="Stack">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git/GitHub</li>
+          </ul>
+          <div class="ext">
+            <a class="btn btn--ghost" href="https://oleofragancias.mitiendanube.com/" target="_blank" rel="noopener">Tienda Tiendanube</a>
+            <a class="btn btn--ghost" href="https://instagram.com/oleo_fragancias" target="_blank" rel="noopener">@oleo_fragancias</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3 data-i18n="about.skills">Habilidades</h3>
+          <ul class="list">
+            <li data-i18n="about.skill1">Estructura semántica y accesible</li>
+            <li data-i18n="about.skill2">Diseños responsive mobile-first</li>
+            <li data-i18n="about.skill3">Buenas prácticas con Git/GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section--alt">
+      <div class="container">
+        <h2 data-i18n="projects.title">Proyectos</h2>
+        <p class="muted" data-i18n="projects.note">Iremos agregando 1 proyecto por semana. Estos son placeholders.</p>
+        <div class="cards">
+          <article class="project-card">
+            <h3>Mini landing</h3>
+            <p data-i18n="projects.card1">Plantilla base para futuros proyectos del portafolio.</p>
+            <a class="link" href="#" aria-label="Demo Mini landing">Demo</a>
+          </article>
+          <article class="project-card">
+            <h3>Componente de tarjeta</h3>
+            <p data-i18n="projects.card2">Card reusable con utilidad de grid y sombras suaves.</p>
+            <a class="link" href="#" aria-label="Demo Componente de tarjeta">Demo</a>
+          </article>
+          <article class="project-card">
+            <h3>Navbar accesible</h3>
+            <p data-i18n="projects.card3">Menú responsive con teclado y aria.</p>
+            <a class="link" href="#" aria-label="Demo Navbar accesible">Demo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="oleo" class="section">
+      <div class="container">
+        <h2>Destacado: Oleo Fragancias</h2>
+        <div class="card">
+          <p>Emprendimiento de fragancias inspirado en lujo accesible. Visita la tienda y seguí el Instagram para novedades.</p>
+          <div class="ext">
+            <a class="btn btn--primary" href="https://oleofragancias.mitiendanube.com/" target="_blank" rel="noopener">Ir a la Tienda</a>
+            <a class="btn" href="https://instagram.com/oleo_fragancias" target="_blank" rel="noopener">Instagram @oleo_fragancias</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 data-i18n="contact.title">Contacto</h2>
+        <form class="form" onsubmit="return false" aria-describedby="contact-help">
+          <label>
+            <span data-i18n="contact.email">Tu email</span>
+            <input type="email" name="email" required autocomplete="email" placeholder="nombre@correo.com" />
+          </label>
+          <label>
+            <span data-i18n="contact.message">Mensaje</span>
+            <textarea name="message" rows="4" required placeholder="Contame sobre tu proyecto"></textarea>
+          </label>
+          <button class="btn btn--primary" type="submit" data-i18n="contact.send">Enviar</button>
+          <p id="contact-help" class="form__help" data-i18n="contact.demo">Formulario de demo (sin backend).</p>
+        </form>
+
+        <div class="contact-quick">
+          <a class="btn btn--ghost" href="mailto:contacto@example.com">Email</a>
+          <a class="btn btn--ghost" href="https://wa.me/541166512779" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__content">
+      <small>© <span id="year"></span> Kuru. Hecho con HTML, CSS y JS.</small>
+      <div class="social">
+        <a href="https://github.com/" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://instagram.com/oleo_fragancias" aria-label="Instagram">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/i18n.js" type="module"></script>
+</body>
+</html>
